@@ -22,34 +22,29 @@ Hardware Support: Raspberry Pi / Jetson Nano
  Face Enrollment for adding new users
  Voice Command Interface for hands-free control
  Navigation Assistance for obstacle awareness
- Screenshots
-
-(Add your screenshots in a screenshots/ folder and update paths below)
-
-🔹 System Architecture
+ Screenshot
 
 
 
 
 🔹 Object Detection Output
 
+<img width="689" height="401" alt="image" src="https://github.com/user-attachments/assets/e6e26b64-fd8d-45ef-84b5-d4ba7c64a3c5" />
 
 
 
 🔹 OCR Text Reading
-
-
+<img width="671" height="316" alt="image" src="https://github.com/user-attachments/assets/f97c8f6f-efff-46ab-84b7-66d690f71805" />
 
 
 🔹 Face Recognition
+<img width="680" height="491" alt="image" src="https://github.com/user-attachments/assets/9567f844-d267-432b-a85d-ab36cfb96fcd" />
+<img width="689" height="559" alt="image" src="https://github.com/user-attachments/assets/5f556037-6201-42b1-a089-df2f030ff116" />
 
-
-
+<img width="638" height="394" alt="image" src="https://github.com/user-attachments/assets/f36051a1-d476-4372-809b-cc12faad5ef0" />
 
 🔹 Web Interface (Flask Dashboard)
-
-
-
+<img width="728" height="398" alt="image" src="https://github.com/user-attachments/assets/72a53b74-4be4-4bb8-a88f-8ecedb9f0954" />
 
 📂 Project Structure
 project/
@@ -64,6 +59,7 @@ project/
 │── static/
 │── templates/
 │── screenshots/
+
 ▶️ How to Run
 # Clone the repository
 git clone https://github.com/your-username/ai-accessibility-glasses.git
@@ -76,16 +72,19 @@ pip install -r requirements.txt
 
 # Run the main system
 python integrated_main.py
+
 💡 Highlights
 Works offline for core features
 Provides real-time audio feedback
 Designed for low-latency performance
 Optimized for edge devices
+
 🔮 Future Enhancements
 GPS-based navigation system
 Mobile app integration
 Cloud-based model updates
 Multi-language voice support
+
 🤝 Contribution
 
 Contributions are welcome! Feel free to fork the repo and submit pull requests.
